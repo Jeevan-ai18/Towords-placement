@@ -1,0 +1,88 @@
+/* ============================================================
+   problem.css
+   ============================================================ */
+.problem-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 60px;
+}
+
+.problem-card {
+  padding: 36px 32px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.4s, border-color 0.4s;
+}
+
+.problem-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(0, 198, 255, 0.3);
+}
+
+.problem-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(0, 198, 255, 0.04), transparent);
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+
+.problem-card:hover::before {
+  opacity: 1;
+}
+
+/* Problem icon */
+.prob-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+}
+
+.prob-icon.red    { background: rgba(239, 68,  68,  0.1); border: 1px solid rgba(239, 68,  68,  0.2); }
+.prob-icon.amber  { background: rgba(245, 158, 11,  0.1); border: 1px solid rgba(245, 158, 11,  0.2); }
+.prob-icon.violet { background: rgba(139, 92,  246, 0.1); border: 1px solid rgba(139, 92,  246, 0.2); }
+
+.prob-title {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.prob-desc {
+  font-size: 0.88rem;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+/* Problem stat */
+.prob-stat {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 1.8rem;
+  font-weight: 400;
+}
+
+.prob-stat.red    { color: #ef4444; }
+.prob-stat.amber  { color: #f59e0b; }
+.prob-stat.violet { color: var(--violet); }
+
+.prob-stat span {
+  font-size: 0.72rem;
+  color: var(--muted);
+  display: block;
+  margin-top: 4px;
+  font-family: var(--font-body);
+}

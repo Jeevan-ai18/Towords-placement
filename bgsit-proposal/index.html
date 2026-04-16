@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reimagining Technical Education at BGSIT — Jeevan Gowda K M</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=JetBrains+Mono:wght@300;400&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Three.js CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/problem.css" />
+  <link rel="stylesheet" href="css/solution.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link rel="stylesheet" href="css/motivation.css" />
+  <link rel="stylesheet" href="css/mentorship.css" />
+  <link rel="stylesheet" href="css/communication.css" />
+  <link rel="stylesheet" href="css/timeline.css" />
+  <link rel="stylesheet" href="css/collaboration.css" />
+  <link rel="stylesheet" href="css/finale.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       CUSTOM CURSOR
+  ═══════════════════════════════════════════ -->
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- ═══════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-logo">BGSIT · 2025</div>
+    <div class="nav-links">
+      <a href="#problem">Problem</a>
+      <a href="#solution">Solution</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#story">Journey</a>
+      <a href="#finale">Vision</a>
+    </div>
+    <div class="nav-cta">
+      <a href="#finale" class="nav-btn">Get Started</a>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+       HERO SECTION
+  ═══════════════════════════════════════════ -->
+  <section id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Final Year Proposal · 2025 · BGSIT
+      </div>
+      <h1 class="hero-title">
+        Reimagining<br />
+        <span class="grad">Technical Education</span><br />
+        at BGSIT
+      </h1>
+      <p class="hero-sub">
+        A Vision for Consistent Learning, Mentorship, and Industry Readiness
+      </p>
+      <p class="hero-name">— Jeevan Gowda K M</p>
+      <a href="#problem" class="cta-btn">
+        Explore the Vision
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path d="M5 12h14M12 5l7 7-7 7" />
+        </svg>
+      </a>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 1: THE PROBLEM
+  ═══════════════════════════════════════════ -->
+  <section id="problem" class="section-wrap">
+    <div class="reveal">
+      <div class="section-tag">// 01 · The Challenge</div>
+    </div>
+    <div class="reveal reveal-delay-1">
+      <h2 class="section-title">What's Holding<br />Students Back?</h2>
+    </div>
+    <div class="reveal reveal-delay-2">
+      <p class="section-desc">
+        Despite raw talent and potential, engineering students at BGSIT face systemic
+        gaps that prevent them from reaching industry readiness.
+      </p>
+    </div>
+
+    <div class="problem-grid">
+      <div class="problem-card reveal reveal-delay-2">
+        <div class="prob-icon red">🗺️</div>
+        <div class="prob-title">No Structured Roadmap</div>
+        <div class="prob-desc">
+          Students navigate their technical journey without a clear, standardized path.
+          Each semester passes with no cumulative skill tracking or goal-setting framework.
+        </div>
+        <div class="prob-stat red">
+          73%
+          <span>students report feeling directionless post-semester</span>
+        </div>
+      </div>
+
+      <div class="problem-card reveal reveal-delay-3">
+        <div class="prob-icon amber">📉</div>
+        <div class="prob-title">Inconsistent Learning</div>
+        <div class="prob-desc">
+          Peak learning happens only during exams. There is no culture of continuous
+          practice, weekly milestones, or measurable progress between academic cycles.
+        </div>
+        <div class="prob-stat amber">
+          60%
+          <span>knowledge retention drop post-examination</span>
+        </div>
+      </div>
+
+      <div class="problem-card reveal reveal-delay-4">
+        <div class="prob-icon violet">👤</div>
+        <div class="prob-title">Low Mentorship Access</div>
+        <div class="prob-desc">
+          Faculty bandwidth limits personalized guidance. Students rarely have access to
+          senior peer mentors or industry professionals who can bridge the theory-practice gap.
+        </div>
+        <div class="prob-stat violet">
+          1:80
+          <span>average mentor-to-student ratio</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 2: THE SOLUTION
+  ═══════════════════════════════════════════ -->
+  <section id="solution" class="section-wrap">
+    <div class="reveal">
+      <div class="section-tag">// 02 · The Solution</div>
+    </div>
+    <div class="reveal reveal-delay-1">
+      <h2 class="section-title">The Core<br />System Architecture</h2>
+    </div>
+    <div class="reveal reveal-delay-2">
+      <p class="section-desc">
+        Seven interlocking pillars that transform how students learn, grow, and get placed
+        — building a self-reinforcing ecosystem of excellence.
+      </p>
+    </div>
+
+    <div class="solution-grid">
+      <div class="sol-card reveal reveal-delay-1">
+        <div class="sol-card-glow"></div>
+        <div class="sol-card-inner">
+          <div class="sol-num">01</div>
+          <span class="sol-icon">🖥️</span>
+          <div class="sol-title">Technical Dashboard</div>
+          <div class="sol-desc">A centralized platform where each student's skills, progress, project history, and interview readiness score live in one glanceable, data-rich interface.</div>
+          <div class="sol-expand">→ Explore feature</div>
+        </div>
+      </div>
+
+      <div class="sol-card reveal reveal-delay-2">
+        <div class="sol-card-glow"></div>
+        <div class="sol-card-inner">
+          <div class="sol-num">02</div>
+          <span class="sol-icon">📊</span>
+          <div class="sol-title">Consistency & Tracking</div>
+          <div class="sol-desc">Daily problem-solving streaks, weekly challenge completions, and monthly skill assessments create an unbroken chain of improvement beyond exam season.</div>
+          <div class="sol-expand">→ See metrics</div>
+        </div>
+      </div>
+
+      <div class="sol-card reveal reveal-delay-3">
+        <div class="sol-card-glow"></div>
+        <div class="sol-card-inner">
+          <div class="sol-num">03</div>
+          <span class="sol-icon">🏆</span>
+          <div class="sol-title">Scoreboard System</div>
+          <div class="sol-desc">A transparent, department-wide leaderboard ranking students by composite scores — DSA, projects, communication, attendance, and mock interviews.</div>
+          <div class="sol-expand">→ View rankings</div>
+        </div>
+      </div>
+
+      <div class="sol-card reveal reveal-delay-4">
+        <div class="sol-card-glow"></div>
+        <div class="sol-card-inner">
+          <div class="sol-num">04</div>
+          <span class="sol-icon">🧑‍🏫</span>
+          <div class="sol-title">Mentorship Team</div>
+          <div class="sol-desc">A structured peer-mentorship model where high-performing seniors guide juniors weekly, supported by faculty champions and industry mentors.</div>
+          <div class="sol-expand">→ Join program</div>
+        </div>
+      </div>
+
+      <div class="sol-card reveal reveal-delay-5">
+        <div class="sol-card-glow"></div>
+        <div class="sol-card-inner">
+          <div class="sol-num">05</div>
+          <span class="sol-icon">🗣️</span>
+          <div class="sol-title">Communication Training</div>
+          <div class="sol-desc">Structured sessions on technical presentation, group discussions, and HR interview skills — turning introverted engineers into confident communicators.</div>
+          <div class="sol-expand">→ See curriculum</div>
+        </div>
+      </div>
+
+      <div class="sol-card reveal reveal-delay-6">
+        <div class="sol-card-glow"></div>
+        <div class="sol-card-inner">
+          <div class="sol-num">06</div>
+          <span class="sol-icon">💼</span>
+          <div class="sol-title">Placement System</div>
+          <div class="sol-desc">A data-driven placement readiness score that gives students a real-time view of their job-readiness — and gives TPO precise, actionable insights per student.</div>
+          <div class="sol-expand">→ Track readiness</div>
+        </div>
+      </div>
+
+      <div class="sol-card reveal reveal-delay-1">
+        <div class="sol-card-glow"></div>
+        <div class="sol-card-inner">
+          <div class="sol-num">07</div>
+          <span class="sol-icon">⚡</span>
+          <div class="sol-title">Hackathons & Events</div>
+          <div class="sol-desc">Monthly internal hackathons, project exhibitions, and inter-college competitions build real portfolios, force collaboration, and simulate product development cycles.</div>
+          <div class="sol-expand">→ See events</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 3: DASHBOARD
+  ═══════════════════════════════════════════ -->
+  <section id="dashboard" class="section-wrap">
+    <div class="reveal"><div class="section-tag">// 03 · Dashboard Preview</div></div>
+    <div class="reveal reveal-delay-1">
+      <h2 class="section-title">Data-Driven<br />Student Intelligence</h2>
+    </div>
+    <div class="reveal reveal-delay-2">
+      <p class="section-desc">A live operating system for academic and professional growth — every metric, every milestone, always visible.</p>
+    </div>
+
+    <div class="dashboard-wrap reveal reveal-delay-3">
+      <div class="dash-topbar">
+        <div class="dash-dot red"></div>
+        <div class="dash-dot amber"></div>
+        <div class="dash-dot green"></div>
+        <div class="dash-title-bar">BGSIT Student Intelligence Dashboard · v2.0</div>
+      </div>
+      <div class="dash-body">
+
+        <!-- Panel 1: Skills -->
+        <div class="dash-panel">
+          <div class="dash-panel-title">Skill Progress</div>
+          <div class="prog-item">
+            <div class="prog-label">
+              <span class="prog-name">Data Structures</span>
+              <span class="prog-val" data-target="87">0%</span>
+            </div>
+            <div class="prog-bar"><div class="prog-fill blue" data-width="87"></div></div>
+          </div>
+          <div class="prog-item">
+            <div class="prog-label">
+              <span class="prog-name">System Design</span>
+              <span class="prog-val" data-target="64">0%</span>
+            </div>
+            <div class="prog-bar"><div class="prog-fill cyan" data-width="64"></div></div>
+          </div>
+          <div class="prog-item">
+            <div class="prog-label">
+              <span class="prog-name">Communication</span>
+              <span class="prog-val" data-target="72">0%</span>
+            </div>
+            <div class="prog-bar"><div class="prog-fill pink" data-width="72"></div></div>
+          </div>
+          <div class="prog-item">
+            <div class="prog-label">
+              <span class="prog-name">Project Portfolio</span>
+              <span class="prog-val" data-target="91">0%</span>
+            </div>
+            <div class="prog-bar"><div class="prog-fill gold" data-width="91"></div></div>
+          </div>
+          <div class="dash-big-stat">
+            <div class="big-stat blue counter" data-target="847">0</div>
+            <div class="stat-label">Total Problems Solved</div>
+            <div class="stat-trend">↑ +42 this week</div>
+          </div>
+        </div>
+
+        <!-- Panel 2: Leaderboard -->
+        <div class="dash-panel">
+          <div class="dash-panel-title">Department Leaderboard</div>
+          <div class="lb-item">
+            <div class="lb-rank gold">🥇</div>
+            <div class="lb-avatar">JG</div>
+            <div class="lb-name">Jeevan Gowda</div>
+            <div class="lb-score">9840</div>
+          </div>
+          <div class="lb-item">
+            <div class="lb-rank silver">🥈</div>
+            <div class="lb-avatar" style="background:linear-gradient(135deg,#06ffd4,#8b5cf6)">AR</div>
+            <div class="lb-name">Arjun Rao</div>
+            <div class="lb-score">9210</div>
+          </div>
+          <div class="lb-item">
+            <div class="lb-rank bronze">🥉</div>
+            <div class="lb-avatar" style="background:linear-gradient(135deg,#f472b6,#8b5cf6)">PS</div>
+            <div class="lb-name">Priya Sharma</div>
+            <div class="lb-score">8875</div>
+          </div>
+          <div class="lb-item">
+            <div class="lb-rank muted">4</div>
+            <div class="lb-avatar" style="background:linear-gradient(135deg,#fbbf24,#f472b6)">KN</div>
+            <div class="lb-name">Kiran Naik</div>
+            <div class="lb-score">8340</div>
+          </div>
+          <div class="lb-item">
+            <div class="lb-rank muted">5</div>
+            <div class="lb-avatar" style="background:linear-gradient(135deg,#22c55e,#06ffd4)">SM</div>
+            <div class="lb-name">Sneha M</div>
+            <div class="lb-score">8105</div>
+          </div>
+          <div class="dash-big-stat">
+            <div class="big-stat cyan counter" data-target="248">0</div>
+            <div class="stat-label">Active Students This Week</div>
+            <div class="stat-trend">↑ +18 from last week</div>
+          </div>
+        </div>
+
+        <!-- Panel 3: Activity -->
+        <div class="dash-panel">
+          <div class="dash-panel-title">Weekly Activity</div>
+          <div class="activity-graph" id="actGraph">
+            <div class="act-bar" data-h="45"></div>
+            <div class="act-bar" data-h="70"></div>
+            <div class="act-bar" data-h="55"></div>
+            <div class="act-bar" data-h="90"></div>
+            <div class="act-bar" data-h="65"></div>
+            <div class="act-bar" data-h="80"></div>
+            <div class="act-bar" data-h="100"></div>
+          </div>
+          <div class="act-days">
+            <div class="act-day">M</div><div class="act-day">T</div>
+            <div class="act-day">W</div><div class="act-day">T</div>
+            <div class="act-day">F</div><div class="act-day">S</div>
+            <div class="act-day">S</div>
+          </div>
+          <div class="mini-stats-grid">
+            <div class="mini-stat">
+              <div class="mini-stat-num cyan counter" data-target="32">0</div>
+              <div class="mini-stat-label">Mock Interviews</div>
+            </div>
+            <div class="mini-stat">
+              <div class="mini-stat-num violet counter" data-target="14">0</div>
+              <div class="mini-stat-label">Projects Live</div>
+            </div>
+            <div class="mini-stat">
+              <div class="mini-stat-num pink counter" data-target="6">0</div>
+              <div class="mini-stat-label">Hackathons Won</div>
+            </div>
+            <div class="mini-stat">
+              <div class="mini-stat-num gold counter" data-target="89">0</div>
+              <div class="mini-stat-label">% Placed Goal</div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /.dash-body -->
+    </div><!-- /.dashboard-wrap -->
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 4: MOTIVATION
+  ═══════════════════════════════════════════ -->
+  <section id="motivation" class="section-wrap">
+    <div class="reveal"><div class="section-tag">// 04 · Motivation System</div></div>
+    <div class="reveal reveal-delay-1">
+      <h2 class="section-title">Gamify the<br />Journey to Excellence</h2>
+    </div>
+    <div class="reveal reveal-delay-2">
+      <p class="section-desc">Transform abstract effort into visible, rewarding progress. When learning feels like leveling up, students don't stop.</p>
+    </div>
+
+    <div class="badges-row reveal reveal-delay-2">
+      <div class="badge-item"><div class="badge-glow"></div><div class="badge-emoji">🔥</div><div class="badge-name">30-Day Streak</div></div>
+      <div class="badge-item"><div class="badge-glow"></div><div class="badge-emoji">⚡</div><div class="badge-name">Speed Coder</div></div>
+      <div class="badge-item"><div class="badge-glow"></div><div class="badge-emoji">🧠</div><div class="badge-name">DSA Master</div></div>
+      <div class="badge-item"><div class="badge-glow"></div><div class="badge-emoji">🎤</div><div class="badge-name">Speaker Pro</div></div>
+      <div class="badge-item"><div class="badge-glow"></div><div class="badge-emoji">🏆</div><div class="badge-name">Hackathon Champ</div></div>
+      <div class="badge-item"><div class="badge-glow"></div><div class="badge-emoji">🚀</div><div class="badge-name">Project Launcher</div></div>
+      <div class="badge-item"><div class="badge-glow"></div><div class="badge-emoji">🎯</div><div class="badge-name">Interview Ready</div></div>
+      <div class="badge-item"><div class="badge-glow"></div><div class="badge-emoji">👑</div><div class="badge-name">Top of Batch</div></div>
+    </div>
+
+    <div class="motivation-grid reveal reveal-delay-3">
+      <div class="mot-card">
+        <div class="mot-card-accent"></div>
+        <div class="mot-card-title">🎖️ Rank Progression System</div>
+        <div class="mot-card-desc">Students earn ranks based on cumulative scores across all pillars. Rank visibility on dashboards creates accountability.</div>
+        <div class="rank-row">
+          <span class="rank-badge blue">Rookie</span>
+          <span class="rank-arrow">→</span>
+          <span class="rank-badge bronze">Coder</span>
+          <span class="rank-arrow">→</span>
+          <span class="rank-badge silver">Builder</span>
+          <span class="rank-arrow">→</span>
+          <span class="rank-badge gold">Elite</span>
+        </div>
+      </div>
+      <div class="mot-card">
+        <div class="mot-card-accent"></div>
+        <div class="mot-card-title">🎁 Weekly Reward Structure</div>
+        <div class="mot-card-desc">Top weekly performers receive recognition — certificates, priority interview slots, mentorship sessions, and department-wide announcements.</div>
+        <div class="reward-list">
+          <div class="reward-item"><span class="reward-icon">🏅</span> Best Problem Solver of the Week</div>
+          <div class="reward-item"><span class="reward-icon">🌟</span> Most Consistent Contributor</div>
+          <div class="reward-item"><span class="reward-icon">🎤</span> Best Communicator Award</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 5: MENTORSHIP
+  ═══════════════════════════════════════════ -->
+  <section id="mentorship" class="section-wrap">
+    <div class="reveal"><div class="section-tag">// 05 · Mentorship Model</div></div>
+    <div class="reveal reveal-delay-1">
+      <h2 class="section-title">The Growth<br />Network</h2>
+    </div>
+    <div class="reveal reveal-delay-2">
+      <p class="section-desc">A cascading mentorship model where knowledge flows from industry into campus, through seniors, and down to every junior student.</p>
+    </div>
+
+    <div class="flow-container reveal reveal-delay-3">
+      <div class="flow-node">
+        <div class="flow-node-icon" style="background:rgba(251,191,36,0.1);border:1px solid rgba(251,191,36,0.2)">🏭</div>
+        <div class="flow-node-label">Industry Experts</div>
+        <div class="flow-node-sub">Real-world insight</div>
+      </div>
+      <div class="flow-arrow"><div class="flow-arrow-line"><div class="flow-arrow-animated"></div></div></div>
+      <div class="flow-node">
+        <div class="flow-node-icon" style="background:rgba(0,198,255,0.1);border:1px solid rgba(0,198,255,0.2)">👨‍🏫</div>
+        <div class="flow-node-label">Faculty Champions</div>
+        <div class="flow-node-sub">Academic bridge</div>
+      </div>
+      <div class="flow-arrow"><div class="flow-arrow-line"><div class="flow-arrow-animated"></div></div></div>
+      <div class="flow-node">
+        <div class="flow-node-icon" style="background:rgba(139,92,246,0.1);border:1px solid rgba(139,92,246,0.2)">🎓</div>
+        <div class="flow-node-label">Senior Mentors</div>
+        <div class="flow-node-sub">Peer accountability</div>
+      </div>
+      <div class="flow-arrow"><div class="flow-arrow-line"><div class="flow-arrow-animated"></div></div></div>
+      <div class="flow-node">
+        <div class="flow-node-icon" style="background:rgba(6,255,212,0.1);border:1px solid rgba(6,255,212,0.2)">🚀</div>
+        <div class="flow-node-label">Student Growth</div>
+        <div class="flow-node-sub">Excellence achieved</div>
+      </div>
+    </div>
+
+    <div class="mentorship-features reveal reveal-delay-4">
+      <div class="ment-feat"><div class="ment-feat-icon">📅</div><div class="ment-feat-title">Weekly 1:1 Sessions</div><div class="ment-feat-desc">Scheduled mentorship check-ins to review progress, solve blockers, and set goals for the coming week.</div></div>
+      <div class="ment-feat"><div class="ment-feat-icon">🔍</div><div class="ment-feat-title">Code Review Culture</div><div class="ment-feat-desc">Senior mentors review junior code, providing industry-grade feedback that builds real engineering habits.</div></div>
+      <div class="ment-feat"><div class="ment-feat-icon">🎯</div><div class="ment-feat-title">Interview Simulation</div><div class="ment-feat-desc">Mock technical and HR interviews conducted by seniors who've been through the process.</div></div>
+      <div class="ment-feat"><div class="ment-feat-icon">📚</div><div class="ment-feat-title">Resource Curation</div><div class="ment-feat-desc">Mentors share curated, role-specific learning paths — eliminating the paralysis of choice for juniors.</div></div>
+      <div class="ment-feat"><div class="ment-feat-icon">🤝</div><div class="ment-feat-title">Alumni Connect</div><div class="ment-feat-desc">Monthly sessions with BGSIT alumni at top companies, providing direct referral pipelines.</div></div>
+      <div class="ment-feat"><div class="ment-feat-icon">📊</div><div class="ment-feat-title">Progress Accountability</div><div class="ment-feat-desc">Mentors log session outcomes in the dashboard — creating a traceable growth record for every mentee.</div></div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 6: COMMUNICATION
+  ═══════════════════════════════════════════ -->
+  <section id="communication" class="section-wrap">
+    <div class="reveal"><div class="section-tag">// 06 · Communication Training</div></div>
+    <div class="reveal reveal-delay-1">
+      <h2 class="section-title">From Silent Coder<br />to Confident Leader</h2>
+    </div>
+    <div class="reveal reveal-delay-2">
+      <p class="section-desc">Technical skills win interviews. Communication skills win offers. We train both.</p>
+    </div>
+
+    <div class="before-after reveal reveal-delay-3">
+      <div class="ba-card">
+        <span class="ba-tag before">BEFORE</span>
+        <div class="speech-bubble left">"I... uh... I implemented a binary search tree, and it works, I think..."</div>
+        <div class="speech-bubble left">"My project is like, a website that shows, um, data..."</div>
+        <div class="ba-highlight">
+          ❌ &nbsp;Struggles to articulate technical decisions<br />
+          ❌ &nbsp;Loses confidence under interviewer pressure<br />
+          ❌ &nbsp;Cannot tell a compelling project story
+        </div>
+      </div>
+      <div class="ba-card ba-card-after">
+        <span class="ba-tag after">AFTER</span>
+        <div class="speech-bubble right">"I designed a BST-based autocomplete system — O(log n) search, handling 10K records in real-time."</div>
+        <div class="speech-bubble right">"Our platform reduced hospital data retrieval time by 40% using an optimized indexing pipeline I built."</div>
+        <div class="ba-highlight ba-highlight-green">
+          ✅ &nbsp;Articulates impact with precision and confidence<br />
+          ✅ &nbsp;Structures answers using STAR framework<br />
+          ✅ &nbsp;Owns the narrative of every project
+        </div>
+      </div>
+    </div>
+
+    <div class="comm-stats reveal reveal-delay-4">
+      <div class="comm-stat"><div class="comm-stat-num">12</div><div class="comm-stat-label">Training Sessions / Semester</div></div>
+      <div class="comm-stat"><div class="comm-stat-num">GD</div><div class="comm-stat-label">Group Discussion Practice</div></div>
+      <div class="comm-stat"><div class="comm-stat-num">PPT</div><div class="comm-stat-label">Technical Presentation Skills</div></div>
+      <div class="comm-stat"><div class="comm-stat-num">3×</div><div class="comm-stat-label">Interview Confidence Increase</div></div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 7: PERSONAL STORY / TIMELINE
+  ═══════════════════════════════════════════ -->
+  <section id="story" class="section-wrap">
+    <div class="reveal"><div class="section-tag">// 07 · Real Impact · Personal Journey</div></div>
+    <div class="reveal reveal-delay-1">
+      <h2 class="section-title">From Student<br />to Proof of Concept</h2>
+    </div>
+    <div class="reveal reveal-delay-2">
+      <p class="section-desc">This proposal isn't theoretical. It's rooted in a personal journey that proves the system works — and could work at scale.</p>
+    </div>
+
+    <div class="timeline reveal reveal-delay-3">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">YEAR 1 · 2022</div>
+        <div class="tl-title">Starting Line: Just Another Engineering Student</div>
+        <div class="tl-desc">Entered BGSIT with potential but no roadmap. Like most students, navigated the curriculum without a structured skill-building plan or mentor to guide the journey.</div>
+        <div class="tl-tags"><span class="tl-tag">Freshman</span><span class="tl-tag">No Roadmap</span></div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">YEAR 2 · 2023</div>
+        <div class="tl-title">Discovery: Building Systems, Not Just Code</div>
+        <div class="tl-desc">Began self-structured learning — daily DSA practice, personal projects, and seeking mentorship beyond the classroom. Recognized the gap between what college taught and what industry wanted.</div>
+        <div class="tl-tags"><span class="tl-tag">Self-Structured Learning</span><span class="tl-tag">DSA Daily</span><span class="tl-tag">Projects</span></div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">YEAR 3 · 2024</div>
+        <div class="tl-title">Swapnodaya Program — The Turning Point</div>
+        <div class="tl-desc">Participated in the Swapnodaya structured training program. This experience crystallized the vision: what if every BGSIT student had access to this level of structured mentorship?</div>
+        <div class="tl-tags"><span class="tl-tag">Swapnodaya Program</span><span class="tl-tag">Structured Training</span><span class="tl-tag">Mentorship</span></div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">YEAR 4 · 2025</div>
+        <div class="tl-title">Interview Rounds: Deloitte · EY · Karkinos Healthcare</div>
+        <div class="tl-desc">The system's output: interview processes at Deloitte, EY, and Karkinos Healthcare. Every round cleared proved that structured preparation and communication training create placement-ready engineers.</div>
+        <div class="tl-tags">
+          <span class="tl-tag">Deloitte</span>
+          <span class="tl-tag">EY</span>
+          <span class="tl-tag">Karkinos Healthcare</span>
+          <span class="tl-tag">Final Year</span>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">TODAY · 2025</div>
+        <div class="tl-title">This Proposal: Scaling What Worked</div>
+        <div class="tl-desc">This isn't just a vision — it's a replication strategy. The same principles that transformed one student's trajectory can now be systematized for every student at BGSIT.</div>
+        <div class="tl-tags"><span class="tl-tag">Scale</span><span class="tl-tag">System Design</span><span class="tl-tag">Legacy</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 8: COLLABORATION
+  ═══════════════════════════════════════════ -->
+  <section id="collaboration" class="section-wrap">
+    <div class="reveal"><div class="section-tag">// 08 · Collaboration Proposal</div></div>
+    <div class="reveal reveal-delay-1">
+      <h2 class="section-title">Build the<br />Alliance</h2>
+    </div>
+    <div class="reveal reveal-delay-2">
+      <p class="section-desc">Partner with proven, structured training programs — and let BGSIT become the model institution for technical education in Karnataka.</p>
+    </div>
+
+    <div class="collab-grid reveal reveal-delay-3">
+      <div>
+        <canvas id="collab-canvas"></canvas>
+      </div>
+      <div class="collab-points">
+        <div class="collab-point">
+          <div class="collab-point-icon">🤝</div>
+          <div>
+            <div class="collab-point-title">Partner with Swapnodaya</div>
+            <div class="collab-point-desc">Formalize the institutional relationship with structured training programs that have a proven track record of placement outcomes.</div>
+          </div>
+        </div>
+        <div class="collab-point">
+          <div class="collab-point-icon">🏢</div>
+          <div>
+            <div class="collab-point-title">Industry Advisory Board</div>
+            <div class="collab-point-desc">Create a standing panel of hiring managers from top firms who review curriculum, conduct mock interviews, and provide direct hiring pipelines.</div>
+          </div>
+        </div>
+        <div class="collab-point">
+          <div class="collab-point-icon">📡</div>
+          <div>
+            <div class="collab-point-title">Digital Infrastructure Investment</div>
+            <div class="collab-point-desc">Commit to building the Technical Dashboard platform — a one-time investment that pays compounding returns across every batch.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ═══════════════════════════════════════════
+       FINAL SECTION
+  ═══════════════════════════════════════════ -->
+  <section id="finale" class="section-wrap">
+    <div class="finale-bg-glow"></div>
+    <div class="reveal">
+      <h2 class="finale-title">
+        Transforming<br />
+        <span class="finale-grad">Potential</span><br />
+        into Excellence
+      </h2>
+    </div>
+    <div class="reveal reveal-delay-1">
+      <p class="finale-sub">Every student who walks into BGSIT deserves a system that sees their potential and builds them into the engineer the industry is waiting for.</p>
+    </div>
+    <div class="reveal reveal-delay-2">
+      <a href="#problem" class="cta-final">
+        Take This Initiative Forward
+        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+          <path d="M5 12h14M12 5l7 7-7 7" />
+        </svg>
+      </a>
+    </div>
+    <div class="credits reveal reveal-delay-3">
+      <div class="credit-item">Presented by <span class="credit-highlight">Jeevan Gowda K M</span></div>
+      <div class="credit-item">Final Year · CSE</div>
+      <div class="credit-item"><span class="credit-highlight">BGS Institute of Technology</span></div>
+      <div class="credit-item">2025</div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer>
+    © 2025 · Jeevan Gowda K M · BGSIT · "Built with the conviction that great systems create great engineers."
+  </footer>
+
+  <!-- ═══════════════════════════════════════════
+       JAVASCRIPT FILES
+  ═══════════════════════════════════════════ -->
+  <script src="js/cursor.js"></script>
+  <script src="js/hero-canvas.js"></script>
+  <script src="js/collab-canvas.js"></script>
+  <script src="js/reveal.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/tilt.js"></script>
+  <script src="js/parallax.js"></script>
+
+</body>
+</html>

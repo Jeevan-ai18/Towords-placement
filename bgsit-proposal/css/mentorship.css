@@ -1,0 +1,112 @@
+/* ============================================================
+   mentorship.css
+   ============================================================ */
+.flow-container {
+  margin-top: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0;
+}
+
+.flow-node {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 30px 24px;
+  min-width: 160px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  position: relative;
+  z-index: 1;
+  transition: all 0.4s;
+}
+
+.flow-node:hover {
+  border-color: rgba(0,198,255,0.4);
+  box-shadow: var(--glow-blue);
+  transform: scale(1.05);
+}
+
+.flow-node-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+}
+
+.flow-node-label {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.flow-node-sub {
+  font-size: 0.75rem;
+  color: var(--muted);
+  text-align: center;
+}
+
+/* Animated arrow connector */
+.flow-arrow {
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  position: relative;
+}
+
+.flow-arrow-line {
+  width: 60px;
+  height: 2px;
+  position: relative;
+  background: linear-gradient(90deg, var(--violet), var(--blue));
+  overflow: hidden;
+}
+
+.flow-arrow-line::after {
+  content: '';
+  position: absolute;
+  right: -1px;
+  top: -4px;
+  border: 5px solid transparent;
+  border-left-color: var(--blue);
+}
+
+.flow-arrow-animated {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(90deg, transparent, rgba(0,198,255,0.8), transparent);
+  animation: flowPulse 2s linear infinite;
+}
+
+/* Feature grid */
+.mentorship-features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 50px;
+}
+
+.ment-feat {
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  transition: all 0.3s;
+}
+
+.ment-feat:hover {
+  border-color: rgba(139,92,246,0.3);
+  transform: translateY(-4px);
+}
+
+.ment-feat-icon  { font-size: 1.4rem; margin-bottom: 10px; }
+.ment-feat-title { font-family: var(--font-display); font-weight: 700; font-size: 0.95rem; margin-bottom: 6px; }
+.ment-feat-desc  { font-size: 0.82rem; color: var(--muted); line-height: 1.6; }

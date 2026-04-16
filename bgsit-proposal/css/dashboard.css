@@ -1,0 +1,212 @@
+/* ============================================================
+   dashboard.css
+   ============================================================ */
+.dashboard-wrap {
+  margin-top: 60px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: 0 40px 100px rgba(0,0,0,0.6), var(--glow-violet);
+}
+
+/* Top bar */
+.dash-topbar {
+  padding: 16px 24px;
+  background: rgba(255,255,255,0.03);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dash-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+.dash-dot.red   { background: #ef4444; }
+.dash-dot.amber { background: #f59e0b; }
+.dash-dot.green { background: #22c55e; }
+
+.dash-title-bar {
+  flex: 1;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+/* Body */
+.dash-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.dash-panel {
+  padding: 28px;
+  border-right: 1px solid var(--border);
+}
+.dash-panel:last-child { border-right: none; }
+
+.dash-panel-title {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+/* Progress bars */
+.prog-item { margin-bottom: 16px; }
+
+.prog-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.prog-name { font-size: 0.82rem; }
+
+.prog-val {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--cyan);
+}
+
+.prog-bar {
+  height: 6px;
+  background: rgba(255,255,255,0.06);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.prog-fill {
+  height: 100%;
+  border-radius: 10px;
+  width: 0;
+  transition: width 2s var(--ease-out);
+}
+.prog-fill.blue   { background: linear-gradient(90deg, var(--blue), var(--violet)); }
+.prog-fill.cyan   { background: linear-gradient(90deg, var(--cyan), var(--blue)); }
+.prog-fill.pink   { background: linear-gradient(90deg, var(--pink), var(--violet)); }
+.prog-fill.gold   { background: linear-gradient(90deg, var(--gold), #f59e0b); }
+
+/* Big stats */
+.dash-big-stat { margin-top: 24px; }
+
+.big-stat {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin: 8px 0;
+}
+.big-stat.blue   { color: var(--blue); }
+.big-stat.cyan   { color: var(--cyan); }
+
+.stat-label  { font-size: 0.78rem; color: var(--muted); }
+.stat-trend  { font-size: 0.78rem; color: #22c55e; margin-top: 4px; }
+
+/* Leaderboard */
+.lb-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+.lb-item:last-of-type { border-bottom: none; }
+
+.lb-rank {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  width: 24px;
+  text-align: center;
+}
+.lb-rank.gold   { color: var(--gold); }
+.lb-rank.silver { color: #94a3b8; }
+.lb-rank.bronze { color: #b45309; }
+.lb-rank.muted  { color: var(--muted); }
+
+.lb-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--blue), var(--violet));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  color: #fff;
+}
+
+.lb-name  { flex: 1; font-size: 0.85rem; }
+.lb-score { font-family: var(--font-mono); font-size: 0.8rem; color: var(--cyan); }
+
+/* Activity graph */
+.activity-graph {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  height: 80px;
+  margin-top: 16px;
+}
+
+.act-bar {
+  flex: 1;
+  border-radius: 4px 4px 0 0;
+  background: linear-gradient(to top, var(--violet), var(--blue));
+  opacity: 0.7;
+  transition: height 1.5s ease, opacity 0.3s;
+  height: 0;
+  min-height: 4px;
+}
+.act-bar:hover { opacity: 1; }
+
+.act-days {
+  display: flex;
+  gap: 6px;
+  margin-top: 8px;
+}
+.act-day {
+  flex: 1;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  color: var(--muted);
+}
+
+/* Mini stat grid */
+.mini-stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.mini-stat {
+  padding: 14px;
+  background: rgba(255,255,255,0.04);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+}
+
+.mini-stat-num {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+.mini-stat-num.cyan   { color: var(--cyan); }
+.mini-stat-num.violet { color: var(--violet); }
+.mini-stat-num.pink   { color: var(--pink); }
+.mini-stat-num.gold   { color: var(--gold); }
+
+.mini-stat-label {
+  font-size: 0.72rem;
+  color: var(--muted);
+}

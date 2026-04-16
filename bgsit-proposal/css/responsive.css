@@ -1,0 +1,65 @@
+/* ============================================================
+   responsive.css — Mobile & tablet breakpoints
+   ============================================================ */
+@media (max-width: 1024px) {
+  .problem-grid        { grid-template-columns: 1fr 1fr; }
+  .mentorship-features { grid-template-columns: 1fr 1fr; }
+  .comm-stats          { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 900px) {
+  /* Navbar */
+  nav#navbar {
+    padding: 16px 24px;
+  }
+  .nav-links { display: none; }
+  .nav-cta   { display: none; }
+
+  /* Sections */
+  .section-wrap {
+    padding: 80px 24px;
+  }
+
+  /* Hero */
+  .hero-content { padding: 0 24px; }
+
+  /* Grids → single column */
+  .problem-grid,
+  .mentorship-features,
+  .before-after,
+  .collab-grid,
+  .motivation-grid { grid-template-columns: 1fr; }
+
+  .solution-grid { grid-template-columns: 1fr; }
+
+  /* Dashboard stacks */
+  .dash-body {
+    grid-template-columns: 1fr;
+  }
+  .dash-panel {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+  .dash-panel:last-child { border-bottom: none; }
+
+  /* Comm stats */
+  .comm-stats { grid-template-columns: 1fr 1fr; }
+
+  /* Flow diagram */
+  .flow-container { flex-direction: column; }
+  .flow-arrow     { transform: rotate(90deg); }
+
+  /* Finale */
+  #finale { padding: 100px 24px; }
+  .finale-title { font-size: 2.8rem; }
+
+  /* Footer */
+  footer { padding: 32px 24px; }
+}
+
+@media (max-width: 480px) {
+  .comm-stats { grid-template-columns: 1fr; }
+  .mini-stats-grid { grid-template-columns: 1fr 1fr; }
+  .badges-row { justify-content: center; }
+  .credits { gap: 16px; }
+}

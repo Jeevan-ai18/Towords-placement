@@ -1,0 +1,84 @@
+/* ============================================================
+   finale.css
+   ============================================================ */
+#finale {
+  padding: 180px 60px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.finale-bg-glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, rgba(139,92,246,0.15) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.finale-title {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 7vw, 6rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  margin-bottom: 24px;
+}
+
+.finale-grad {
+  background: linear-gradient(135deg, var(--blue), var(--violet), var(--pink));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.finale-sub {
+  font-size: 1.1rem;
+  color: var(--muted);
+  max-width: 500px;
+  margin: 0 auto 48px;
+  line-height: 1.8;
+}
+
+/* Final CTA button */
+.cta-final {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 52px;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(135deg, var(--blue), var(--violet), var(--pink));
+  background-size: 200% 200%;
+  animation: gradShift 4s ease infinite;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: #fff;
+  cursor: none;
+  box-shadow: 0 0 80px rgba(139,92,246,0.5), 0 0 160px rgba(0,198,255,0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.cta-final:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 0 100px rgba(139,92,246,0.7), 0 0 200px rgba(0,198,255,0.3);
+}
+
+/* Credits row */
+.credits {
+  margin-top: 80px;
+  padding-top: 40px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.credit-item {
+  font-size: 0.8rem;
+  color: var(--muted);
+  font-family: var(--font-mono);
+}
+
+.credit-highlight { color: var(--blue); }
